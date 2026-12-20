@@ -1,2 +1,29 @@
-# dsa
-Daily DSA practice — one problem a day, reviewed and pushed
+# DSA — Daily Practice 🧩
+
+One problem a day, in **TypeScript**, reviewed before it's pushed.
+
+I'm Daniyal Syed, a Full Stack Engineer. This repo is my daily data-structures-and-algorithms practice log: each solution includes the problem, my approach in my own words, clean typed code, and time/space complexity.
+
+## How it works
+
+1. One problem every morning, progressing through patterns: arrays & hashing → two pointers → sliding window → stack → binary search → linked list → trees → heaps → graphs → DP basics → mixed revision.
+2. I review the problem and explain the approach myself.
+3. The reviewed solution is cleaned up, tested, and pushed the same day.
+
+## Structure
+
+```
+solutions/
+  day-01-two-sum.ts
+  day-02-....ts
+```
+
+## Progress
+
+| Day | Problem | Pattern | Date |
+| --- | --- | --- | --- |
+| 1 | Two Sum | Hash map | 2026-12-20 |
+
+---
+
+🐛→✨ Turning bugs into features, daily — [@bug.to.feature.ai](https://www.instagram.com/bug.to.feature.ai/) · [Portfolio](https://daniyal-syed.netlify.app) · [LinkedIn](https://www.linkedin.com/in/daniyal1229/)
