@@ -23,6 +23,7 @@ solutions/
 | Day | Problem | Pattern | Date |
 | --- | --- | --- | --- |
 | 1 | Two Sum | Hash map | 2026-12-20 |
+| 2 | Valid Anagram | Frequency counting | 2026-12-21 |
 
 ---
 
