@@ -24,6 +24,7 @@ solutions/
 | --- | --- | --- | --- |
 | 1 | Two Sum | Hash map | 2026-12-20 |
 | 2 | Valid Anagram | Frequency counting | 2026-12-21 |
+| 3 | Group Anagrams | Hash map with sorted key | 2026-12-22 |
 
 ---
 
