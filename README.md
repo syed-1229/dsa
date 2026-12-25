@@ -27,6 +27,7 @@ solutions/
 | 3 | Group Anagrams | Hash map with sorted key | 2026-12-22 |
 | 4 | Top K Frequent Elements | Hash map + bucket sort | 2026-12-23 |
 | 5 | Product of Array Except Self | Prefix / suffix product | 2026-12-24 |
+| 6 | Valid Palindrome | Two pointers | 2026-12-25 |
 
 ---
 
