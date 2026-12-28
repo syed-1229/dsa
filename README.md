@@ -30,6 +30,7 @@ solutions/
 | 6 | Valid Palindrome | Two pointers | 2026-12-25 |
 | 7 | Two Sum II | Two pointers | 2026-12-26 |
 | 8 | 3Sum | Sorting + two pointers | 2026-12-27 |
+| 9 | Container With Most Water | Two pointers | 2026-12-28 |
 
 ---
 
