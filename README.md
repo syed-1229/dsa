@@ -33,6 +33,7 @@ solutions/
 | 9 | Container With Most Water | Two pointers | 2026-12-28 |
 | 10 | Best Time to Buy and Sell Stock | Sliding window | 2026-12-29 |
 | 11 | Longest Substring Without Repeating Characters | Sliding window | 2026-12-30 |
+| 12 | Minimum Size Subarray Sum | Sliding window | 2026-12-31 |
 
 ---
 
