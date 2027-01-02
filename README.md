@@ -36,6 +36,7 @@ solutions/
 | 12 | Minimum Size Subarray Sum | Sliding window | 2026-12-31 |
 | 13 | Valid Parentheses | Stack | 2027-01-01 |
 | 14 | Binary Search | Binary search | 2027-01-02 |
+| 15 | Reverse Linked List | Linked list | 2027-01-02 |
 
 ---
 
