@@ -35,6 +35,7 @@ solutions/
 | 11 | Longest Substring Without Repeating Characters | Sliding window | 2026-12-30 |
 | 12 | Minimum Size Subarray Sum | Sliding window | 2026-12-31 |
 | 13 | Valid Parentheses | Stack | 2027-01-01 |
+| 14 | Binary Search | Binary search | 2027-01-02 |
 
 ---
 
